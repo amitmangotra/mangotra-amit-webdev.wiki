@@ -1,0 +1,1 @@
+[UML Class Diagram](https://www.lucidchart.com/publicSegments/view/aa0565bc-bca4-4b1d-96f6-320af21d65f9/image.jpeg)
