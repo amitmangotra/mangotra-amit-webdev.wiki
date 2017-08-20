@@ -1,3 +1,5 @@
+`[Prototype](https://mangotra-amit-webdev.herokuapp.com/project/index.html#!/)`<br />
+<br />
 **_User to User Relation_**:<br />
 
 Login as End User(Role1) [username: alice, password: alice]<br />
@@ -15,4 +17,3 @@ _**User to Domain Relation**_:<br />
 
 Login as Event Organizer(Role2) [username: bob, password: bob]<br />
 On the navbar, there is a "Create Event" link. Click on it to create event. It will open the event creation form. Click on "Publish Event" to create it. It will redirect to Profile page. Now on "Created Events" panel, click View button and it will display the list of organizer's created events.
-
