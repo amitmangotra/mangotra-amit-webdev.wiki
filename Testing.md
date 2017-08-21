@@ -55,12 +55,12 @@ OR<br /><br />
 **USE CASE 6 (Detailed Search Result)**<br />
 To test this case, follow these steps:<br />
 1. Go to home page of my project<br />
-2. Enter name of city to get list of Top 30 places of interest in that city<br /><br />
+2. Enter term or zip code to get search results<br /><br />
 
 OR<br /><br />
 1. Log in as Alice/Bob<br />
 2. Go to "Search" link at the top of the profile page<br />
-3. Enter name of city to get list of Top 30 places of interest in that city<br /><br />
+3. Enter any term like food, python, java, data science etc, to get events related to it<br /><br />
 
 
 **USE CASE 7 (Admin providing CRUD services - i.e. create/read/update/delete any user)**<br />
