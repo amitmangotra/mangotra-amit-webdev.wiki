@@ -2,10 +2,9 @@ Welcome to the mangotra-amit-webdev wiki!
 
 I am currently pursuing Master's in _Computer Science_ at _Northeastern University, Boston_.
 
-Academic Projects:
+Academic Project:
 * _INFORMATION RETRIEVAL SYSTEM_: Using two Retrieval Models (_BM-25_ Retrieval Model and _tf-idf_ Retrieval Model),
 created a search engine which uses crawled data and generate index to search a given query.
-* _BLUETOOTH CHAT APP_: Developed an Android app which uses Bluetooth functionality (instead of mobile data) to text
 
 
 This repository is for assignments and project for Web Development(CS-5610).
